@@ -1,0 +1,15 @@
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+.venv/
+venv/
+uni/
+
+# Archivos de macOS
+.DS_Store
+
+# Configuración local
+.env
